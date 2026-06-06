@@ -225,7 +225,6 @@ public class PenentuJumlahHari extends javax.swing.JFrame {
             int tahun = Integer.parseInt(tahunStr);
             String bulan = (String) BulanCombo.getSelectedItem();
             
-            // Memanggil class HitungHari terpisah
             HitungHari kalkulator = new HitungHari();
             int jumlahHari = kalkulator.hitung(tahun, bulan);
             
